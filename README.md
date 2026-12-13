@@ -1,12 +1,12 @@
 Hi 👋 My name is Luke Wagener
 ==============================
 
-Business IT student at Red River College Polytechnic
+BSc Computer Science student at GBS Malta
 ----------------------------------------------------
 
-I am an aspiring software/web developer currently in my fourth term of the BIT program at RRCP.
+I am an aspiring software/web developer currently in my second year at GBS Malta.
 
-* 🌍  I'm based in Winnipeg, Manitoba
+* 🌍  I'm based in Gozo, Malta
 * ✉️  You can contact me at [lukewagener1@gmail.com](mailto:lukewagener1@gmail.com)
 * 🧠  I'm learning JAVA, C#, HTML, CSS, JS, React, NextJS, SQL, Python
 * 🤝  I'm open to collaborating on anything!
